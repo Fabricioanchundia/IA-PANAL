@@ -153,11 +153,11 @@ wheels = [
 
 [[package]]
 name = "diskcache-community"
-version = "5.8.4"
+version = "5.8.5"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ab/19/7b58d6973c4021034936d595051916e850549bff096dffa3edefcd3310b2/diskcache_community-5.8.4.tar.gz", hash = "sha256:ed359124af93879978b2851a81f437c4e708f946e4ee5db7256b95f562ee0eeb", size = 140255, upload-time = "2026-11-06T07:12:38.556Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/37/be/7d958592a9b2867896a464e5d9cfe7110b7f53ffa4bcfba330364fbbda06/diskcache_community-5.8.5.tar.gz", hash = "sha256:f9d771b4ab53606cd9a4111d6dd065370e6a42eb2a6c22ea22d6558b85e62f12", size = 141485, upload-time = "2026-11-11T09:12:23.402Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fa/07/dd836e64b6dfcae13ff48a24e1f0522af1f266c8eac0a678b8d03fb27dbf/diskcache_community-5.8.4-py3-none-any.whl", hash = "sha256:5c60a23a3f245616f9425144c936181709ccf69e5885ef25325b29cd7c4e3744", size = 83062, upload-time = "2026-11-06T07:12:36.776Z" },
+    { url = "https://files.pythonhosted.org/packages/72/3f/c585913b31d53560a521f792af2baec9f187e8bd624b36f0a980b45ba0c9/diskcache_community-5.8.5-py3-none-any.whl", hash = "sha256:a4f603839e2f802fb49a29f7239206017b12e001eb1e26a696af4fa0290cd7df", size = 83349, upload-time = "2026-11-11T09:12:22.088Z" },
 ]
 
 [[package]]
@@ -578,7 +578,7 @@ wheels = [
 
 [[package]]
 name = "pysigma"
-version = "2.0.2"
+version = "2.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "diskcache-community" },
@@ -591,9 +591,9 @@ dependencies = [
     { name = "requests" },
     { name = "types-pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/67/94/2463945ca70f2d5135768c1898545a0df85586d1b0e66cc1842a649134b7/pysigma-2.0.2.tar.gz", hash = "sha256:c8fac45d24adfa14aeebcbab95929066116b2dbcc0816498066af56dda039832", size = 154540, upload-time = "2026-11-01T19:18:02.244Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/61/9c/682f74ebcdf42fb71bbb1a872164cacd75145844ae0849f7d2fe610d4999/pysigma-2.1.2.tar.gz", hash = "sha256:2c3af666d331d9ae01f3d4c646deba150d12655b9df75a7024b21f5044be44d1", size = 165557, upload-time = "2026-11-24T21:43:26.926Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e8/c0/de77e7cbf0b8d9ee161d8a5206c7b5ef56d5fb98caa1e660f14e0e0002ff/pysigma-2.0.2-py3-none-any.whl", hash = "sha256:8fb128597a5d3812219d4dd17c76426bc480ea9875325c5eeeac114d6d8ebbec", size = 186061, upload-time = "2026-11-01T19:18:00.631Z" },
+    { url = "https://files.pythonhosted.org/packages/79/54/e6f7b56cc0bfa1101575e134b17a5c8692e49ddee95875753991e710e097/pysigma-2.1.2-py3-none-any.whl", hash = "sha256:ad37fa540c653bc571039b64d452942b70096fbdb1b5727401ccfbaa60b3ef60", size = 200354, upload-time = "2026-11-24T21:43:25.551Z" },
 ]
 
 [[package]]
@@ -700,11 +700,11 @@ wheels = [
 
 [[package]]
 name = "types-pyyaml"
-version = "6.0.12.20261103"
+version = "6.0.12.20261122"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d9/82/2ed4d215a2840b467a9a864f03b0d21904250e28f5e1f006ad36fba0311a/types_pyyaml-6.0.12.20261103.tar.gz", hash = "sha256:7a1b5f837881dd35d5448b5f18275164f89f206185e31e8eae6e0b42607bc001", size = 18911, upload-time = "2026-11-03T08:45:23.714Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3d/fe/e4d32b089d06f3b5d2f3f1909b1cb450ce2e18ea6e2c1863d2b29ad0090e/types_pyyaml-6.0.12.20261122.tar.gz", hash = "sha256:7fa577c893a1db255cbb02320884ffcb97b7a219fe515bec6c5f15d5d3af41ed", size = 19093, upload-time = "2026-11-22T08:57:28.481Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e8/10/4353eb86278f6a59aeb9fe2be4d979c20b110b4009fa455a3ea6467cf5cb/types_pyyaml-6.0.12.20261103-py3-none-any.whl", hash = "sha256:444654c61f635dab82c092a511aa96a0ce31164810784b9a37314e3e56532ac8", size = 21299, upload-time = "2026-11-03T08:45:22.749Z" },
+    { url = "https://files.pythonhosted.org/packages/4c/71/8dc5553ca25c3a4799ce789f8300d2c3933d427585222c431c77450ed60d/types_pyyaml-6.0.12.20261122-py3-none-any.whl", hash = "sha256:689fbbe883b60471166dede9dba6ac0dbdbcf0ea98062d7ec195430f5bbdb009", size = 21356, upload-time = "2026-11-22T08:57:27.509Z" },
 ]
 
 [[package]]
